@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kaleab Denboba | Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- AI-assisted: basic page structure made with help from Claude, then edited by me -->
+
+    <!-- Nav bar: logo plus links to every page. It is the same on all 3 pages -->
+    <header>
+      <nav>
+        <a href="index.html" class="logo">Kaleab</a>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="portfolio.html" class="active">Portfolio</a></li>
+          <li><a href="policy.html">Policy</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Page title -->
+      <h1 class="center">My Projects</h1>
+      <p class="center">Things I have built, and things I will build soon.</p>
+
+      <!-- Project cards: each card shows one project with a picture, a short description, and links -->
+      <div class="cards">
+        <!-- Final project card: Organization Structure Comparison (recursion / trees) -->
+        <article class="card">
+          <!-- Simple drawing of two org charts with the same shape -->
+          <svg
+            viewBox="0 0 320 150"
+            role="img"
+            aria-label="Two org charts with the same shape but different names"
+            style="
+              width: 100%;
+              height: auto;
+              background: #f4f6fb;
+              border-radius: 8px;
+            "
+          >
+            <g stroke="#555" stroke-width="2">
+              <line x1="80" y1="30" x2="40" y2="80" />
+              <line x1="80" y1="30" x2="120" y2="80" />
+              <line x1="40" y1="80" x2="40" y2="125" />
+              <line x1="240" y1="30" x2="200" y2="80" />
+              <line x1="240" y1="30" x2="280" y2="80" />
+              <line x1="200" y1="80" x2="200" y2="125" />
+            </g>
+            <g fill="#2f5bd3">
+              <circle cx="80" cy="30" r="14" />
+              <circle cx="40" cy="80" r="14" />
+              <circle cx="120" cy="80" r="14" />
+              <circle cx="40" cy="125" r="12" />
+            </g>
+            <g fill="#e0a800">
+              <circle cx="240" cy="30" r="14" />
+              <circle cx="200" cy="80" r="14" />
+              <circle cx="280" cy="80" r="14" />
+              <circle cx="200" cy="125" r="12" />
+            </g>
+            <text
+              x="160"
+              y="85"
+              text-anchor="middle"
+              font-size="26"
+              font-family="sans-serif"
+              fill="#333"
+            >
+              =
+            </text>
+          </svg>
+          <h3>Organization Structure Comparison (Final Project)</h3>
+          <p>
+            A technical interview problem: given two company org charts as
+            nested lists ([name, [direct reports]]), return True if both charts
+            have the same shape, whatever the names are. I treated each chart as
+            a tree and used recursion: two people match if they have the same
+            number of direct reports and each pair of reports also matches. I
+            also compared stack and queue approaches.
+          </p>
+          <p>
+            The part I'm proudest of: I noticed the problem's rules disagreed
+            with each other (names "don't matter," but Example 2 returned False
+            because of names). I pointed it out in my interview, chose a rule,
+            and explained why. Careful reading like this is the same habit I use
+            in code review and security work.
+          </p>
+          <!-- TODO: replace the # links with my real video, Playground, and doc links -->
+          <p>
+            <a href="#" target="_blank">🎥 Interview video</a> ·
+            <a href="#" target="_blank">💻 Code</a> ·
+            <a href="#" target="_blank">📄 Written analysis</a>
+          </p>
+        </article>
+
+        <article class="card">
+          <img src="magiktap.jpg" alt="Screenshot of MagikTap" />
+          <h3>MagikTap</h3>
+          <p>
+            An NFC digital business card. I helped with CI/CD pipelines and code
+            review.
+          </p>
+          <!-- Live demo and code are not public for this project -->
+          <p class="private-note">
+            🔒 Live demo and code not publicly available
+          </p>
+        </article>
+
+        <article class="card">
+          <img src="blueandyellow.jpg" alt="Screenshot of trucking website" />
+          <h3>Blue + Yellow Trucking</h3>
+          <p>A full-stack website for a trucking company.</p>
+          <!-- Live demo and code are not public for this project -->
+          <p class="private-note">
+            🔒 Live demo and code not publicly available
+          </p>
+        </article>
+
+        <article class="card">
+          <img
+            src="Jerusalem.jpg"
+            alt="Screenshot of Jerusalem Textile website"
+          />
+          <h3>Jerusalem Textile</h3>
+          <p>A simple website for a textile business in Hawassa.</p>
+          <!-- Live demo and code are not public for this project -->
+          <p class="private-note">
+            🔒 Live demo and code not publicly available
+          </p>
+        </article>
+      </div>
+
+      <!-- Coming soon cards: empty spots for projects I have not built yet -->
+      <div class="cards">
+        <article class="card coming-soon">
+          <h3>+ Coming Soon</h3>
+          <p>Future project</p>
+        </article>
+        <article class="card coming-soon">
+          <h3>+ Coming Soon</h3>
+          <p>Future project</p>
+        </article>
+        <article class="card coming-soon">
+          <h3>+ Coming Soon</h3>
+          <p>Future project</p>
+        </article>
+      </div>
+    </main>
+
+    <!-- Footer: copyright line, same on every page -->
+    <footer>
+      <p>© 2026 Kaleab Denboba</p>
+    </footer>
+  </body>
+</html>
